@@ -1,0 +1,20 @@
+{
+  "name": "nemo",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "services/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:mobile": "npm --workspace=@nemo/mobile run start",
+    "dev:api": "npm --workspace=@nemo/api run dev",
+    "build:api": "npm --workspace=@nemo/api run build",
+    "typecheck": "npm --workspace=@nemo/api run typecheck && npm --workspace=@nemo/mobile run typecheck",
+    "test": "node --import tsx --test tests/finance.test.ts",
+    "test:groq": "node --env-file=services/api/.env scripts/check-groq.mjs",
+    "sample:pdf": "node scripts/sample-statement.mjs --write",
+    "test:pdf": "node --import tsx scripts/check-pdf.mjs"
+  }
+}

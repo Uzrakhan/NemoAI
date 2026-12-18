@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Nemo",
+    "slug": "nemo",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "nemo",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "android": {
+      "package": "com.nemo.finance"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-notifications",
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Allow Nemo to hear your onboarding answers.",
+          "speechRecognitionPermission": "Allow Nemo to transcribe your answers."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
